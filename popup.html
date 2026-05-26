@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SuperCopy</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup">
+      <header class="topbar">
+        <svg class="brandLogo" viewBox="0 0 36 36" aria-hidden="true">
+          <defs>
+            <linearGradient id="brandLogoGradient" x1="8" y1="7" x2="29" y2="30" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#7C3CFF"/>
+              <stop offset="0.55" stop-color="#6538F2"/>
+              <stop offset="1" stop-color="#20C6EC"/>
+            </linearGradient>
+          </defs>
+          <rect x="8" y="7" width="14" height="18" rx="5" fill="#D8CCFF"/>
+          <rect x="14" y="10" width="15" height="18" rx="5" fill="url(#brandLogoGradient)"/>
+          <path d="M20.5 19 27.8 21.8 24.2 23.5 22.5 27.1Z" fill="#FFFFFF" stroke="#A99BFF" stroke-width="1.35" stroke-linejoin="round"/>
+        </svg>
+        <h1>SuperCopy</h1>
+        <button class="closeButton" type="button" aria-label="关闭">×</button>
+      </header>
+
+      <section class="hero">
+        <div>
+          <h2>选中即复制</h2>
+          <p id="statusText" class="statusText">已开启 · 当前网页可用</p>
+        </div>
+
+        <label class="switchControl">
+          <input id="toggle" type="checkbox" role="switch" aria-label="开启自动复制">
+          <span></span>
+        </label>
+      </section>
+
+      <p class="sectionLabel">操作区</p>
+      <section class="actions" aria-label="复制操作">
+        <button id="superCopyButton" type="button" data-tooltip="复制网页标题、链接和当前选中文字，适合做资料引用">
+          <span aria-hidden="true">⧉</span>
+          复制完整引用
+        </button>
+        <button id="copyPageButton" type="button" data-tooltip="只复制当前网页标题和链接，适合保存来源">
+          <span aria-hidden="true">↗</span>
+          复制标题链接
+        </button>
+      </section>
+
+      <section class="historyHeader">
+        <h2>最近复制</h2>
+        <button id="clearHistoryButton" type="button">清空</button>
+      </section>
+
+      <ol id="historyList" class="historyList"></ol>
+      <p id="emptyState" class="emptyState">暂无复制历史</p>
+      <p class="privacyHint">历史仅保存在本机</p>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

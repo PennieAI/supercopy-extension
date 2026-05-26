@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="g128" x1="31" y1="27" x2="104" y2="109" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3CFF"/>
+      <stop offset=".55" stop-color="#6538F2"/>
+      <stop offset="1" stop-color="#20C6EC"/>
+    </linearGradient>
+    <filter id="shadow128" x="0" y="0" width="128" height="128" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#3E2EA5" flood-opacity=".14"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow128)">
+    <rect x="1" y="2" width="80" height="104" rx="25" fill="#D8CCFF"/>
+    <rect x="30" y="15" width="84" height="104" rx="25" fill="url(#g128)"/>
+    <path d="M59 56 118 78.5 89.1 92 75.6 120.9Z" fill="#fff" stroke="#A99BFF" stroke-width="6.2" stroke-linejoin="round"/>
+  </g>
+</svg>
